@@ -7,7 +7,7 @@ import sys # Digunakan untuk melacak loss minimum
 # =====================================================================
 
 # --- PENGATURAN OLEH PENGGUNA ---
-inisialisasi_metode = 'normal'
+inisialisasi_metode = 'nguyen-widrow'
 epochs_fase1 = 50
 epochs_fase2 = 50
 patience = 5
